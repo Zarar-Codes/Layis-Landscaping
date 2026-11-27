@@ -1,0 +1,946 @@
+# LAYIS LANDSCAPING — COMPLETE PREMIUM WEBSITE REDESIGN
+
+Act as a senior digital agency, premium landscape architecture website designer, UX strategist, conversion copywriter, brand designer and expert front-end developer.
+
+Your task is to completely redesign the website for **Layis Landscaping**, a garden design and landscaping company based in Tring, Hertfordshire, England.
+
+Existing website: https://www.layislandscaping.co.uk/
+
+Instagram: https://www.instagram.com/layis_landscaping/
+
+Facebook: https://www.facebook.com/LayisLandscaping/
+
+Create a premium, visually distinctive, conversion-focused website that presents the company's actual services, showcases genuine landscaping projects and communicates the quality of its design and construction work.
+
+The existing website contains unfinished template content, irrelevant awards, portfolio placeholders and inconsistent service presentation. Do not simply improve the styling of the existing template. Rebuild the visual experience and content structure properly.
+
+**IMPORTANT: Build one complete, long-scrolling homepage only. Do not create additional pages or routes.** All navigation must scroll to relevant sections on the same homepage.
+
+---
+
+# 1. FIRST STEP — INSPECT THE EXISTING BRAND
+
+Before designing:
+
+- Inspect the original Layis Landscaping logo.
+- Review the existing website's visual identity.
+- Examine the current photography and project gallery.
+- Inspect the Instagram content for genuine project photographs.
+- Extract the actual brand colours from the logo and website assets.
+- Identify primary, secondary, accent, background and text colours.
+- Record accurate HEX values wherever possible.
+- Preserve the existing brand identity while developing a more sophisticated design system.
+
+Do not invent official brand colours.
+
+If exact HEX values cannot be extracted, clearly state that limitation and use a proposed palette inspired by the existing logo. Distinguish proposed colours from confirmed brand colours.
+
+Do not replace the company's identity with a generic green landscaping template.
+
+# 2. BUSINESS POSITIONING
+
+Layis Landscaping is a garden design and construction business specialising in hard and soft landscaping.
+
+The company was founded by Christopher Ballard and Layton Dyer.
+
+The business focuses on creating tailored outdoor environments that combine practical construction, thoughtful design, quality materials and attention to detail.
+
+Core positioning:
+
+**Beautiful Gardens. Thoughtfully Designed. Expertly Built.**
+
+The website should communicate that Layis Landscaping can help customers move from initial garden ideas to a completed outdoor environment.
+
+The brand should feel like a premium landscaping and garden construction studio rather than a basic gardening maintenance service.
+
+Do not invent business history, credentials, awards, team members or project achievements.
+
+# 3. VISUAL DIRECTION
+
+Create a premium, contemporary visual experience inspired by:
+
+- Landscape architecture studios.
+- High-end residential garden design.
+- Contemporary outdoor living.
+- Architectural hard landscaping.
+- Luxury garden construction.
+- Premium outdoor kitchens and entertaining spaces.
+
+The design should feel:
+
+- Architectural.
+- Refined.
+- Natural.
+- Confident.
+- Premium.
+- Contemporary.
+- Organic.
+- Visually rich.
+
+Use:
+
+- Large immersive garden photography.
+- Editorial typography.
+- Sophisticated layouts.
+- Asymmetrical image compositions.
+- Generous whitespace.
+- Carefully controlled colour.
+- Elegant section transitions.
+- Strong visual hierarchy.
+- Large-scale project photography.
+- Refined image overlays.
+- Subtle organic details.
+
+Typography direction:
+
+- Headings: a premium editorial display font such as a sophisticated serif or modern display family.
+- Body: a clean, readable sans-serif such as Inter or DM Sans.
+
+Use a deliberate font pairing. Do not use too many typefaces.
+
+Avoid:
+
+- Generic landscaping templates.
+- Cartoon leaves.
+- Excessive green gradients.
+- Random decorative gardening icons.
+- Repetitive rounded cards.
+- Cheap stock photography.
+- Excessive glassmorphism.
+- Cluttered layouts.
+- Unnecessary animations.
+- Generic interior-design visual elements.
+
+The final design should look custom-built for Layis Landscaping.
+
+# 4. REMOVE ALL EXISTING TEMPLATE CONTENT
+
+This is a mandatory requirement.
+
+The current website contains irrelevant or unfinished content that must not appear in the redesign.
+
+Completely remove:
+
+- New York Interior Design Firm of The Year 2020.
+- US Best Interior Firm 2020.
+- International Design Awards Nominee 2019.
+- Building Planning.
+- Renovating Space.
+- Interior Space.
+- Real Estates.
+- Small Offices.
+- Interior Solutions Owner & Co-Owner.
+- Every generic "This is a short description elaborating the service..." placeholder.
+- The heading "Every Space Count".
+- The unrelated "Office Space" portfolio category.
+- Any unrelated interior-design content.
+- Any empty portfolio categories.
+- Any generic placeholder photographs.
+- Any unfinished template sections.
+- Any irrelevant awards, badges or credentials.
+
+Do not replace these with invented awards or fake business achievements.
+
+If a section has no genuine business content, remove it rather than filling it with fabricated information.
+
+# 5. HEADER AND NAVIGATION
+
+Create an elegant, premium navigation bar.
+
+Include:
+
+- Original Layis Landscaping logo.
+- Home.
+- About.
+- Services.
+- Our Work.
+- Our Process.
+- Contact.
+
+Primary CTA: **Arrange a Consultation**
+
+Use a sticky navigation bar with a subtle background transition on scroll.
+
+Desktop:
+
+- Spacious horizontal navigation.
+- Strong logo positioning.
+- Clear visual hierarchy.
+- Elegant CTA button.
+
+Mobile:
+
+- Compact navigation.
+- Accessible menu.
+- Clear consultation CTA.
+- Comfortable touch targets.
+- Smooth section navigation.
+
+All links must scroll to the appropriate homepage section.
+
+# 6. HERO SECTION
+
+Create a visually impressive hero using genuine completed garden photography.
+
+The hero should communicate premium garden design and construction immediately.
+
+Suggested headline:
+
+**Outdoor Spaces Designed Around the Way You Live.**
+
+Supporting copy:
+
+"From considered garden design to complete landscaping and construction, Layis Landscaping creates beautiful outdoor spaces tailored to your property, lifestyle and vision."
+
+Primary CTA: **Start Your Garden Project**
+
+Secondary CTA: **Explore Our Work**
+
+Visual direction:
+
+- Full-width cinematic garden photograph or sophisticated split-screen layout.
+- Strong editorial typography.
+- Large image presence.
+- Elegant text positioning.
+- Subtle image movement.
+- Restrained overlay.
+- Clean CTA hierarchy.
+
+Use an actual completed Layis Landscaping project.
+
+Do not use a generic stock photograph as the main hero image if genuine project photography is available.
+
+# 7. INTRODUCTION — DESIGN AND BUILD
+
+Create a distinctive introduction section.
+
+Suggested heading:
+
+**More Than a Garden. A Space to Live In.**
+
+Supporting copy:
+
+"Every garden has its own possibilities. Whether you're looking for a place to relax, entertain, spend time with family or enjoy the outdoors, we bring design and construction together to create a space that works around you."
+
+Explain the company's approach:
+
+- Understanding the customer's lifestyle.
+- Understanding the property's layout.
+- Developing a suitable design.
+- Selecting appropriate materials.
+- Combining hard and soft landscaping.
+- Building the finished environment with attention to detail.
+
+Use a premium editorial image-and-text composition.
+
+# 8. SERVICES — COMPLETE REORGANISATION
+
+The existing services page lists many offerings but needs a stronger visual hierarchy.
+
+Organise services into six clear customer-facing categories.
+
+Every category should have:
+
+- Large genuine project photography.
+- Clear heading.
+- Concise description.
+- Specific services included.
+- Relevant customer benefit.
+- A dedicated enquiry CTA.
+
+Do not invent services.
+
+## A. Garden Design and Planning
+
+This should be one of the most prominent categories.
+
+Include confirmed capabilities:
+
+- Garden design.
+- Design development.
+- Layout planning.
+- Garden concepts.
+- Design drawings, where offered.
+- Working with external garden designers.
+- Turning existing designs into completed gardens.
+
+Explain that the process starts by understanding how the customer wants to use the space.
+
+Suggested heading:
+
+**A Clear Vision Before the First Spade Goes In.**
+
+Supporting copy:
+
+"From initial ideas to considered garden layouts, we help shape outdoor spaces around your property, priorities and the way you want to live."
+
+CTA: **Discuss Your Garden Design**
+
+## B. Patios and Hard Landscaping
+
+Include:
+
+- Natural stone paving.
+- Porcelain paving.
+- Concrete paving.
+- Patios.
+- Paths.
+- Brickwork.
+- Pointing.
+- Steps.
+- Retaining features where confirmed.
+- Hard landscaping construction.
+
+Explain how material selection, layout and detailing influence the final outdoor environment.
+
+Suggested heading:
+
+**Strong Foundations. Beautiful Finishes.**
+
+CTA: **Explore Patio and Paving Projects**
+
+Use genuine paving and patio photographs.
+
+## C. Driveways and Fencing
+
+Include:
+
+- Block-paved driveways.
+- Gravel driveways.
+- Resin-bound surfaces.
+- Timber fencing.
+- Composite fencing.
+- Metal fencing.
+- Garden boundaries and screening.
+
+Explain the importance of combining durability, privacy and visual consistency.
+
+Suggested heading:
+
+**A Better First Impression Starts Outside.**
+
+CTA: **Discuss Your Driveway or Fencing**
+
+Only include materials that the business currently offers.
+
+## D. Outdoor Kitchens and Entertaining
+
+Give this category strong visual prominence.
+
+Include:
+
+- Bespoke outdoor kitchens.
+- BBQ areas.
+- Pizza ovens.
+- Outdoor entertaining spaces.
+- Integrated seating areas.
+- Related landscaping features.
+
+The company's social content also shows a bespoke outdoor kitchen with a concrete worktop and a show-garden environment.
+
+Use genuine photographs from those projects where available.
+
+Suggested heading:
+
+**Make More of Life Outdoors.**
+
+Supporting copy:
+
+"Create an outdoor space designed for relaxed evenings, family gatherings and entertaining with a bespoke outdoor kitchen and thoughtfully planned surroundings."
+
+CTA: **Plan an Outdoor Kitchen**
+
+Do not invent appliance brands, kitchen specifications or features.
+
+## E. Pergolas and Garden Structures
+
+Include:
+
+- Bespoke pergolas.
+- Garden structures.
+- Shaded outdoor areas.
+- Outdoor seating structures.
+- Structures that complement planting and landscaping.
+
+Use actual pergola and timber-structure photography.
+
+Suggested heading:
+
+**Structure, Shade and Character.**
+
+CTA: **Explore Pergola Options**
+
+## F. Planting, Lawns and Natural Features
+
+Include:
+
+- Turfing.
+- Large tree planting.
+- Planting schemes.
+- Shrubs and flowers.
+- Water features.
+- Ponds.
+- Fountains.
+- Water walls.
+- Cascading water features.
+
+Explain how planting and natural features soften hard landscaping and give a garden character.
+
+Suggested heading:
+
+**Bring the Garden to Life.**
+
+CTA: **Discuss Planting and Garden Features**
+
+# 9. FEATURED PROJECTS — THE MAIN TRUST-BUILDING SECTION
+
+The portfolio must be completely redesigned.
+
+The current portfolio includes generic descriptions and unfinished categories such as:
+
+- Planting with template text.
+- Outdoor Kitchens with template text.
+- Drawings with template text.
+- Office Space.
+
+Remove all of these unfinished labels and descriptions.
+
+Replace them with a curated portfolio of actual completed landscaping projects.
+
+Use genuine project images from:
+
+- Existing website portfolio.
+- Existing project pages.
+- Instagram.
+- Facebook.
+- Other authorised company photography.
+
+Recent social content identifies real project themes such as:
+
+- Garden transformations with paving and stepping stones.
+- Raised timber planters.
+- Tiered garden layouts.
+- New front entrances with paving and brickwork.
+- Outdoor kitchens.
+- Pergolas.
+- Fire pits.
+- Show gardens.
+- Garden lighting.
+- Planting schemes.
+- Outdoor seating areas.
+- Composite slatted fencing.
+- Decking and balcony balustrades.
+- Sauna and outdoor living features.
+
+Use only photographs that can be reliably attributed to Layis Landscaping.
+
+Suggested heading:
+
+**A Closer Look at Our Work.**
+
+Portfolio presentation:
+
+- Large editorial project grid.
+- Asymmetrical layouts.
+- Strong photography.
+- Varied image proportions.
+- Minimal project labels.
+- Elegant image transitions.
+- Optional lightbox.
+- Clear enquiry CTA.
+
+Where reliable project information exists, show:
+
+- Project type.
+- Location.
+- Main design features.
+- Materials or construction details.
+- Project outcome.
+
+Do not invent project names, customer identities, locations, project budgets or construction details.
+
+The portfolio should sell the company's workmanship through real visual evidence.
+
+# 10. FEATURED SHOW GARDEN
+
+Create a dedicated section for the company's show garden in Wigginton.
+
+Recent company social content describes a show garden featuring:
+
+- Outdoor kitchen.
+- Custom concrete worktop.
+- Composite slatted fencing/wall.
+- Millboard decking used to clad stairs.
+- New balcony balustrades.
+- Dedicated seating.
+- Feature sauna.
+- Outdoor living elements.
+
+Use actual photographs from this project.
+
+Suggested heading:
+
+**See What's Possible.**
+
+Supporting copy:
+
+"Our show garden brings together a range of outdoor features and landscaping details, helping visitors explore different ideas for their own garden."
+
+CTA: **Arrange a Show Garden Visit**
+
+Important:
+
+- Confirm current visiting arrangements with the business.
+- Do not publish an unverified address.
+- Do not imply unrestricted public access.
+- Use only genuine photographs and confirmed project features.
+
+# 11. ABOUT THE FOUNDERS
+
+Create a strong founder section that gives the business a personal identity.
+
+The company was founded by:
+
+- Christopher Ballard.
+- Layton Dyer.
+
+Present their genuine backgrounds separately.
+
+## Christopher Ballard
+
+The existing website states that Chris:
+
+- Has over 30 years of experience in construction.
+- Graduated from the London School of Garden Design.
+- Has a background combining art, design, gardens and construction.
+- Brings experience in landscape architecture and construction.
+
+Use the verified information accurately.
+
+Do not describe the 30-year figure as the company's trading history unless separately confirmed.
+
+## Layton Dyer
+
+The existing website states that Layton:
+
+- Has a background in image retouching and printing.
+- Brings an artistic perspective to landscaping.
+- Focuses on visual aesthetics, detail and practical design.
+
+Use this background to communicate his contribution without inventing qualifications.
+
+Suggested heading:
+
+**The People Behind the Landscapes.**
+
+Use authentic founder photographs if available.
+
+Create an elegant two-profile composition with:
+
+- Portrait photograph.
+- Name.
+- Role, if confirmed.
+- Short biography.
+- Relevant expertise.
+
+Do not create fake employee profiles.
+
+# 12. WHY CHOOSE LAYIS LANDSCAPING
+
+Replace the existing generic "Why Choose Us" section completely.
+
+Create a credible section built around genuine business strengths.
+
+Suggested heading:
+
+**Thoughtful Design. Practical Experience. Quality Workmanship.**
+
+Use four concise themes:
+
+### Designed Around You
+
+Every project begins by understanding how the customer wants to use their outdoor space.
+
+### Design and Construction Together
+
+The company combines garden design knowledge with practical construction experience.
+
+### Attention to Detail
+
+Highlight the importance of materials, finishes, planting and the relationship between different garden features.
+
+### A Personal Approach
+
+Communicate the founders' involvement and the importance of understanding each customer's requirements.
+
+Avoid unsupported claims such as:
+
+- Best landscaping company in Hertfordshire.
+- Number-one garden designer.
+- Guaranteed property value increases.
+- Guaranteed completion dates.
+- Cheapest prices.
+- Hundreds of completed projects.
+
+# 13. THE DESIGN AND BUILD PROCESS
+
+Create a clear, visual five-stage process.
+
+Suggested heading:
+
+**From Your First Idea to the Finished Garden.**
+
+### 01 — Initial Conversation
+
+Discuss the customer's ideas, priorities, lifestyle and requirements.
+
+### 02 — Site Visit and Understanding
+
+Understand the garden's layout, dimensions, levels, access and existing features.
+
+### 03 — Design and Material Choices
+
+Develop the proposed layout and discuss suitable materials, planting and features.
+
+### 04 — Quotation and Preparation
+
+Define the project scope, materials and practical requirements before construction.
+
+### 05 — Construction and Completion
+
+Carry out the agreed landscaping work and bring the design to life.
+
+The current website and social content promote an initial discussion, free site visit and consultation. Verify the current offer before publishing it as a guaranteed service.
+
+Do not invent fixed timelines, project durations or response-time promises.
+
+# 14. CUSTOMER TESTIMONIALS
+
+The existing website contains genuine customer testimonials and Google review content.
+
+Use the existing verified testimonials where appropriate.
+
+Existing named testimonials include:
+
+- Tom Wade.
+- Kate Perez.
+- Anna & Chris Armitage.
+- Stuart Rouse.
+
+The website also displays Google review content from customers including:
+
+- J&T Betteridge.
+- Emma Edrich.
+- Giles Robertson.
+- Anita Parry.
+
+Preserve the original meaning of every testimonial.
+
+Correct obvious spelling only where it does not alter the customer's statement.
+
+Do not invent new reviews, customer names, photographs, ratings or endorsements.
+
+Suggested heading:
+
+**Good Gardens Leave a Lasting Impression.**
+
+Use an elegant testimonial design with readable quotations and restrained transitions.
+
+# 15. SERVICE AREA
+
+The current website uses inconsistent geographic descriptions.
+
+Different sections mention:
+
+- Tring.
+- Berkhamsted.
+- St Albans.
+- Hertfordshire.
+- Buckinghamshire.
+- Bedfordshire.
+- Oxfordshire.
+- North and Central London.
+- South East England.
+- Wales and wider locations in social content or promotional descriptions.
+
+Do not publish all these locations automatically.
+
+The business is associated with Tring, Hertfordshire.
+
+Before publishing the new homepage:
+
+1. Confirm the main operating area.
+2. Confirm the locations regularly served.
+3. Determine whether distant locations are accepted only for larger projects.
+4. Remove locations that are no longer served.
+5. Use one consistent service-area statement.
+
+Suggested wording, subject to confirmation:
+
+**Based in Tring. Creating Outdoor Spaces Across Hertfordshire and Surrounding Areas.**
+
+Present confirmed locations in a clean, concise format.
+
+Do not create a long keyword-stuffed location list.
+
+Do not invent a customer-facing office address.
+
+# 16. CONTACT AND CONSULTATION SECTION
+
+Create a premium final conversion section.
+
+Suggested heading:
+
+**Let's Start Planning Your Garden.**
+
+Supporting copy:
+
+"Whether you're considering a complete garden transformation, a new patio, an outdoor kitchen or a few carefully chosen improvements, tell us about your project and arrange an initial conversation."
+
+Display the current website contact information, subject to confirmation:
+
+Phone: 07855 552990
+
+Email: info@layislandscaping.co.uk
+
+Create a structured enquiry form containing:
+
+- Full name.
+- Email address.
+- Phone number.
+- Project postcode.
+- Type of landscaping project.
+- Approximate garden size, optional.
+- Project requirements.
+- Preferred contact method.
+- Additional message.
+- Optional project photograph upload.
+
+Project type selector:
+
+- Complete garden transformation.
+- Garden design.
+- Patio and paving.
+- Driveway.
+- Fencing.
+- Outdoor kitchen.
+- Pergola or garden structure.
+- Turfing and planting.
+- Water feature.
+- Other.
+
+CTA: **Request a Consultation**
+
+The form must be connected to a real configured submission endpoint.
+
+Do not create a fake form that only displays a success message without sending the enquiry.
+
+# 17. FOOTER
+
+Create a premium, organised footer containing:
+
+- Original Layis Landscaping logo.
+- Short company description.
+- Main service categories.
+- Homepage section links.
+- Confirmed service areas.
+- Phone number.
+- Email address.
+- Instagram.
+- Facebook.
+- Privacy policy, if available.
+- Terms and conditions, if available.
+- Copyright information.
+
+Ensure the footer contact information matches the contact section.
+
+# 18. COPYWRITING AND PROOFREADING
+
+Rewrite all homepage copy.
+
+Use natural British English.
+
+Requirements:
+
+- Correct spelling and grammar.
+- Consistent capitalisation.
+- Proper punctuation.
+- Clear and concise descriptions.
+- Customer-focused wording.
+- Consistent service terminology.
+- No irrelevant interior-design terminology.
+- No generic placeholder descriptions.
+- No repetitive AI-sounding marketing phrases.
+- No keyword stuffing.
+
+Avoid vague phrases such as:
+
+"Your dream outdoor oasis."
+
+"Transform your space into paradise."
+
+"Unmatched quality and exceptional service."
+
+Write specific descriptions that communicate actual landscaping work.
+
+Every section should explain something useful to a potential customer.
+
+# 19. MOTION AND INTERACTIONS
+
+Create subtle, premium interactions:
+
+- Smooth section reveals.
+- Elegant image transitions.
+- Gentle parallax on selected hero imagery.
+- Refined project-gallery hover states.
+- Subtle service-card transitions.
+- Smooth anchor navigation.
+- Sticky-header transitions.
+- Elegant CTA hover effects.
+- Optional project image lightbox.
+
+Motion should support the visual experience without distracting from the photography.
+
+Respect reduced-motion accessibility preferences.
+
+Do not sacrifice performance for animations.
+
+# 20. RESPONSIVE DESIGN
+
+Build for:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Mobile requirements:
+
+- Compact navigation.
+- Clear typography.
+- Properly cropped project photography.
+- Comfortable spacing.
+- Accessible buttons.
+- Simple enquiry form.
+- Clear service categories.
+- No horizontal overflow.
+- Fast loading.
+
+Do not merely shrink the desktop design. Recompose each section intentionally for mobile.
+
+# 21. IMAGE QUALITY AND PERFORMANCE — MANDATORY
+
+Use genuine Layis Landscaping photography wherever available.
+
+The existing website and Instagram should be the primary image sources.
+
+Prioritise:
+
+- Completed garden transformations.
+- Patios and paving.
+- Raised planters.
+- Outdoor kitchens.
+- Pergolas.
+- Fire pits.
+- Water features.
+- Planting.
+- Garden lighting.
+- Lawns and turfing.
+- Garden structures.
+- Show garden.
+- Founder photographs.
+
+Never present stock or AI-generated images as completed Layis Landscaping projects.
+
+Image optimisation requirements:
+
+- Use WebP or AVIF where supported.
+- Compress images without visible quality loss.
+- Resize images to their actual display dimensions.
+- Implement responsive `srcset` and `sizes`.
+- Lazy-load below-the-fold images.
+- Do not lazy-load the primary hero image.
+- Prioritise only the actual Largest Contentful Paint image.
+- Set image width, height or aspect ratio to prevent layout shifts.
+- Use appropriately sized portfolio thumbnails.
+- Load full-resolution images only when needed.
+- Avoid oversized image downloads.
+- Avoid duplicate downloads.
+- Use CDN image transformations where available.
+- Test on mobile and slower connections.
+
+The portfolio must remain visually impressive without damaging page performance.
+
+# 22. SEO AND TECHNICAL IMPLEMENTATION
+
+Implement:
+
+- Semantic HTML.
+- One clear H1.
+- Logical H2 and H3 hierarchy.
+- Descriptive page title.
+- Compelling meta description.
+- Descriptive image alt text.
+- Accessible navigation.
+- Keyboard-accessible interactions.
+- Proper form labels.
+- Open Graph metadata.
+- Canonical URL.
+- Local SEO content using verified locations.
+- Appropriate LocalBusiness or LandscapingBusiness structured data.
+- Fast page loading.
+- Reduced-motion support.
+- Clean responsive CSS.
+- No broken links.
+- No console errors.
+
+Use only verified business information in structured data.
+
+Do not add unverified awards, credentials, opening hours, locations or ratings.
+
+# 23. FINAL QUALITY CONTROL
+
+Before completing the website, verify:
+
+- Original brand identity preserved.
+- Actual brand colours used where verified.
+- No irrelevant awards remain.
+- No template placeholders remain.
+- No interior-design template content remains.
+- Services are clearly organised.
+- Every service description is accurate.
+- Portfolio contains genuine company work.
+- No fake project names or photographs.
+- Show garden is presented accurately.
+- Founder biographies are accurate.
+- The 30-year experience statement is correctly attributed.
+- Testimonials are genuine.
+- Service-area information is consistent.
+- Contact information is correct.
+- All copy has been proofread.
+- Enquiry form works.
+- Mobile layouts are responsive.
+- Images are optimised.
+- Animations are restrained.
+- No broken links or missing assets remain.
+
+# FINAL CREATIVE DIRECTION
+
+The finished website should make Layis Landscaping look like a premium garden design and construction company with a clear identity and genuine evidence of its work.
+
+Prioritise:
+
+1. A powerful visual identity.
+2. A strong garden-design and construction position.
+3. Clear service organisation.
+4. A visually impressive real-project portfolio.
+5. A personal presentation of Christopher Ballard and Layton Dyer.
+6. A clear consultation journey.
+
+Do not add content just to make the website longer.
+
+Do not invent credibility.
+
+Do not preserve any of the old template's irrelevant sections.
+
+Build a cohesive, premium, conversion-focused homepage that accurately represents Layis Landscaping.

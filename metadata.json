@@ -1,0 +1,6 @@
+{
+  "name": "Layis Landscaping",
+  "description": "Garden design and landscaping studio based in Tring, Hertfordshire, creating tailored outdoor spaces across Hertfordshire and surrounding areas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

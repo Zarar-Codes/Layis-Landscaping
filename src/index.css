@@ -1,0 +1,218 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-canvas: #f7f7f5;
+  --color-surface: #edece8;
+  --color-ink: #181a19;
+  --color-ink-muted: #4b524e;
+  --color-border: #dddcd6;
+  --color-forest: #234232;
+  --color-forest-dark: #1a3326;
+  --color-bronze: #8c7a5b;
+}
+
+:root {
+  --ease-architectural: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-micro: 180ms;
+  --dur-reveal: 640ms;
+  --dur-media: 720ms;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #f7f7f5;
+    color: #181a19;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #234232;
+    outline-offset: 3px;
+  }
+}
+
+/* Lightweight compositor-only section & element reveals */
+.reveal {
+  opacity: 0;
+  transition-property: opacity, transform;
+  transition-duration: var(--dur-reveal);
+  transition-timing-function: var(--ease-architectural);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal-up {
+  transform: translate3d(0, 22px, 0);
+}
+
+.reveal-fade {
+  transform: translate3d(0, 0, 0);
+}
+
+.reveal-scale {
+  transform: scale3d(0.975, 0.975, 1);
+}
+
+.reveal-line {
+  opacity: 1;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition-property: transform;
+  transition-duration: 820ms;
+  transition-timing-function: var(--ease-architectural);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale3d(1, 1, 1);
+}
+
+.reveal-line.is-visible {
+  transform: scaleX(1);
+}
+
+/* Zero-latency initial hero choreography */
+@keyframes heroRise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-enter {
+  animation: heroRise 760ms var(--ease-architectural) both;
+}
+
+.hero-enter-delay-1 {
+  animation-delay: 110ms;
+}
+
+.hero-enter-delay-2 {
+  animation-delay: 210ms;
+}
+
+.hero-enter-delay-3 {
+  animation-delay: 310ms;
+}
+
+/* Consistent interactive micro-transitions (<= 200ms) */
+.nav-link-underline {
+  position: relative;
+}
+
+.nav-link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--dur-micro) var(--ease-architectural);
+}
+
+.nav-link-underline:hover::after,
+.nav-link-underline[data-active="true"]::after {
+  transform: scaleX(1);
+}
+
+.media-zoom {
+  transition: transform var(--dur-media) var(--ease-architectural);
+}
+
+.group:hover .media-zoom,
+.group:focus-visible .media-zoom {
+  transform: scale3d(1.035, 1.035, 1);
+}
+
+/* Modal / panel transitions */
+@keyframes panelEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scale3d(0.985, 0.985, 1);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale3d(1, 1, 1);
+  }
+}
+
+.panel-enter {
+  animation: panelEnter 240ms var(--ease-architectural) both;
+}
+
+@keyframes backdropFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.backdrop-enter {
+  animation: backdropFade 200ms ease-out both;
+}
+
+/* Defer offscreen rendering on older devices without affecting anchor jumps */
+.section-defer {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 760px;
+}
+
+/* Respect reduced motion accessibility preferences everywhere */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal,
+  .reveal-up,
+  .reveal-fade,
+  .reveal-scale,
+  .reveal-line {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .hero-enter,
+  .panel-enter,
+  .backdrop-enter {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .media-zoom,
+  .nav-link-underline::after {
+    transition: none !important;
+  }
+
+  .group:hover .media-zoom,
+  .group:focus-visible .media-zoom {
+    transform: none !important;
+  }
+}
